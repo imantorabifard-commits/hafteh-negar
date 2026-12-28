@@ -262,6 +262,7 @@ input {
 }
 
 .progress-track {
+  display: block;
   width: 100%;
   height: 7px;
   overflow: hidden;
@@ -270,6 +271,7 @@ input {
 }
 
 .progress-fill {
+  display: block;
   height: 100%;
   width: 0%;
   border-radius: var(--radius-pill);

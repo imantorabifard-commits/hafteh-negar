@@ -236,7 +236,7 @@ function createHabitItem(habit) {
   const head = document.createElement('header');
   head.className = 'habit-item__head';
 
-  const info = document.createElement('div');
+  const info = document.createElement('section');
   info.className = 'habit-item__info';
 
   const title = document.createElement('h2');
